@@ -44,3 +44,5 @@ next-env.d.ts
 
 # large media files
 *.mp4
+
+/artifacts/cloudflare-pages/seo-release/

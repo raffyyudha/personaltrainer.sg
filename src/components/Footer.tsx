@@ -78,6 +78,7 @@ export default function Footer() {
                 { name: "Home", url: "/" },
                 { name: "About Us", url: "/about" },
                 { name: "Services", url: "/services" },
+                { name: "Training Locations", url: "/singapore" },
                 { name: "Rates", url: "/rates" },
                 { name: "Results", url: "/results" },
                 { name: "Contact Us", url: "/contact" },

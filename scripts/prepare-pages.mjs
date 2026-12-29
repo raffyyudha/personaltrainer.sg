@@ -31,9 +31,16 @@ for (const filename of await walk(output)) {
   removedPayloads++;
 }
 
-// Pages serves extensionless HTML URLs itself. Preserve the legacy privacy URL
-// with an HTTP redirect rather than relying on Next's client-side redirect.
-await writeFile(path.join(output, "_redirects"), "/privacy /privacy-policy 301\n");
+// Next copies public/_redirects. Check each local destination, including anchors.
+const rules = await readFile(path.join(output, "_redirects"), "utf8");
+for (const rule of rules.trim().split(/\r?\n/)) {
+  const [source, destination, status] = rule.split(/\s+/);
+  const [route, anchor] = destination.split("#");
+  if (status !== "301" || source === route) throw new Error("Invalid redirect: " + rule);
+  const file = route === "/" ? "index.html" : route.slice(1) + (route.endsWith(".xml") ? "" : ".html");
+  const content = await readFile(path.join(output, file), "utf8");
+  if (anchor && !content.includes('id="' + anchor + '"')) throw new Error("Missing target: " + destination);
+}
 
 const sitemap = await readFile(path.join(output, "sitemap.xml"), "utf8");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]));

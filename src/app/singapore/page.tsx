@@ -1,5 +1,5 @@
 import React from "react";
-import Metadata from "next";
+
 import Link from "@/components/SiteLink";
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
@@ -10,12 +10,12 @@ import {
   SINGAPORE_CONDOS
 } from "@/data/pseo/locations";
 import { PSEO_SERVICES } from "@/data/pseo/services";
-import { PSEO_DEMOGRAPHICS } from "@/data/pseo/demographics";
-import { MapPin, Dumbbell, Train, Building, Users, Sparkles, ArrowRight, ShieldCheck, Search } from "lucide-react";
+
+import { MapPin, Dumbbell, Train, Building, ShieldCheck } from "lucide-react";
 
 export const metadata = {
   title: "Personal Training Singapore Directory | All Locations, MRTs & Condos",
-  description: "Browse certified personal training services across all 55 Singapore planning areas, 145+ MRT stations, and 300+ condominiums. Mobile doorstep, condo gym & studio coaching.",
+  description: "Find a personal trainer in Singapore by area, MRT station or condominium. Compare training options and ask about trial sessions near you.",
   alternates: {
     canonical: "https://www.personaltrainer.sg/singapore"
   }
@@ -23,7 +23,7 @@ export const metadata = {
 
 export default function SingaporeDirectoryPage() {
   const services = Object.values(PSEO_SERVICES);
-  const demographics = Object.values(PSEO_DEMOGRAPHICS);
+
 
   return (
     <div className="min-h-screen bg-[#0a0a0c] text-white selection:bg-[#D4AF37] selection:text-black">
@@ -44,13 +44,13 @@ export default function SingaporeDirectoryPage() {
 
           <div className="pt-4 flex flex-wrap justify-center gap-4 text-xs font-medium text-gray-400">
             <span className="flex items-center gap-1.5 bg-white/5 px-4 py-2 rounded-full border border-white/10">
-              <ShieldCheck className="w-4 h-4 text-emerald-400" /> 55 Planning Areas
+              <ShieldCheck className="w-4 h-4 text-emerald-400" /> {SINGAPORE_AREAS.length} Areas
             </span>
             <span className="flex items-center gap-1.5 bg-white/5 px-4 py-2 rounded-full border border-white/10">
-              <Train className="w-4 h-4 text-blue-400" /> 145+ MRT Stations
+              <Train className="w-4 h-4 text-blue-400" /> {SINGAPORE_MRTS.length} MRT Stations
             </span>
             <span className="flex items-center gap-1.5 bg-white/5 px-4 py-2 rounded-full border border-white/10">
-              <Building className="w-4 h-4 text-purple-400" /> 300+ Condominiums
+              <Building className="w-4 h-4 text-purple-400" /> {SINGAPORE_CONDOS.length} Condominiums
             </span>
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function SingaporeDirectoryPage() {
             <h2 className="text-2xl font-bold text-white flex items-center gap-2">
               <Dumbbell className="w-5 h-5 text-[#D4AF37]" /> Core Fitness Services
             </h2>
-            <p className="text-xs text-gray-400">Select a service to find coaching near your area</p>
+            <p className="text-xs text-gray-400">Choose a service, then select your area to see local training options.</p>
           </div>
         </div>
 
@@ -92,10 +92,16 @@ export default function SingaporeDirectoryPage() {
                 </p>
               </div>
 
-              <div className="pt-4 mt-4 border-t border-white/5 flex items-center justify-between text-xs font-semibold text-[#D4AF37]">
-                <span>Explore Singapore Areas</span>
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
-              </div>
+              <details className="pt-4 mt-4 border-t border-white/5 text-xs text-[#D4AF37]">
+                <summary className="cursor-pointer font-semibold">Explore Singapore Areas</summary>
+                <ul className="grid grid-cols-2 gap-3 mt-4">
+                  {SINGAPORE_AREAS.map(area => (
+                    <li key={area.slug}>
+                      <Link className="hover:underline" href={`/singapore/${svc.slug}-${area.slug}-singapore`}>{area.name}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             </div>
           ))}
         </div>
@@ -132,7 +138,7 @@ export default function SingaporeDirectoryPage() {
           <h2 className="text-2xl font-bold text-white flex items-center gap-2">
             <Train className="w-5 h-5 text-blue-400" /> Personal Trainers Near MRT Stations
           </h2>
-          <p className="text-xs text-gray-400">Zero-commute coaching walking distance from major stations</p>
+          <p className="text-xs text-gray-400">Choose a station to explore training options nearby.</p>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3">
@@ -156,7 +162,7 @@ export default function SingaporeDirectoryPage() {
             <h2 className="text-2xl font-bold text-white flex items-center gap-2">
               <Building className="w-5 h-5 text-purple-400" /> Condominium Fitness Coaching
             </h2>
-            <p className="text-xs text-gray-400">Mobile doorstep personal trainer at your private condo gym</p>
+            <p className="text-xs text-gray-400">Check your estate?s rules for external trainers before booking.</p>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">

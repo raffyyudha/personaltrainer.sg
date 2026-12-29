@@ -275,12 +275,12 @@ export default function Home() {
               </h1>
               <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
                 <a
-                  href="https://wa.me/6591081781"
+                  href="https://wa.me/6591081781?text=Hi%20DONN%2C%20could%20I%20check%20trial%20session%20fees%20and%20availability%20in%20my%20area%3F"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary group text-center px-8 py-4.5 text-base sm:text-lg font-extrabold tracking-wider shadow-lg shadow-[#800020]/40"
                 >
-                  <span>WHATSAPP PERSONALTRAINER.SG</span>
+                  <span>ASK ABOUT A TRIAL ON WHATSAPP</span>
                   <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform duration-300 shrink-0" />
                 </a>
                 <a
@@ -312,7 +312,7 @@ export default function Home() {
                 </h2>
                 
                 <p className="text-[15.5px] lg:text-[17.5px] text-gray-200 leading-[1.65] font-sans mb-5 font-normal">
-                  PersonalTrainer.sg provides structured coaching for Weight Loss Training, Strength Training, Senior Fitness Training, Couple Training, Kickboxing Fitness and Lifestyle Transformation.
+                  Looking for a personal trainer in Singapore? Train at <Link className="text-[#C5A059] underline" href="/services#home-condo-training">home or in your condo gym</Link> with a programme built around your goals. Explore <Link className="text-[#C5A059] underline" href="/services#weight-loss">weight loss coaching</Link>, <Link className="text-[#C5A059] underline" href="/services#strength-training">strength training</Link> or <Link className="text-[#C5A059] underline" href="/services#senior-fitness">senior fitness</Link>. Compare <Link className="text-[#C5A059] underline" href="/personal-trainer-cost-singapore">personal training costs</Link> before booking.
                 </p>
 
                 <div className="bg-[#800020]/15 border-l-2 border-[#C5A059] p-4 rounded-r-lg">

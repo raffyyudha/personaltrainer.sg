@@ -177,9 +177,9 @@ export default function AboutPage() {
             The Personal Trainer cost is a function of which package is purchased. In order for me to suggest which Personal Training package suits you most, I have found it most effective to start with a consultation where we meet in order to understand your fitness background and goals.
           </span>{" "}
           <span>
-            For our complete 2026 price breakdown, trial session fees, and per-session rates, explore our{" "}
+            For our complete price breakdown, trial session fees, and per-session rates, explore our{" "}
             <Link href="/personal-trainer-cost-singapore" className="text-[#C5A059] underline hover:text-white font-semibold">
-              Personal Trainer Cost in Singapore 2026 Guide
+              Personal Trainer Cost in Singapore Guide
             </Link>.
           </span>{" "}
           <span>
@@ -279,6 +279,9 @@ export default function AboutPage() {
             </h1>
             <p className="text-gray-100 text-base sm:text-lg md:text-xl max-w-3xl mx-auto mb-6 leading-relaxed font-sans normal-case tracking-normal font-normal">
               Md Salaudin Adam (DONN) is the Founder and Fitness Director of PersonalTrainer.sg, providing professional Personal Training in Singapore for clients who want serious results, proper coaching, better health, stronger bodies and long term lifestyle transformation.
+            </p>
+            <p className="text-sm text-gray-200 mb-5">
+              Comparing freelance personal trainers in Singapore? Check who will coach you, where you can train and <Link href="/rates" className="text-[#C5A059] underline">what each package includes</Link>.
             </p>
             <p className="text-sm uppercase tracking-[0.2em] text-gray-400 font-bold">
               <Link href="/" className="hover:text-[#C5A059] transition-colors">Home</Link> 

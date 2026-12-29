@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Client Results and Transformations Singapore | PersonalTrainer.sg",
-  description: "View client results, transformation highlights and progress stories from PersonalTrainer.sg. Professional Personal Training in Singapore for Weight Loss Training, Strength Training, Body Toning and Lifestyle Transformation.",
+  title: "Body Transformation Singapore | Client Results & Stories",
+  description: "See body transformation photos and client stories from Singapore. Explore weight loss and strength training options and ask about a trial session.",
   alternates: {
     canonical: "https://www.personaltrainer.sg/results"
   }

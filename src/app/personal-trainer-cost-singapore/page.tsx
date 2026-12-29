@@ -68,7 +68,7 @@ export default function PersonalTrainerCostSingaporePage() {
       {
         "@type": "Article",
         "@id": "https://www.personaltrainer.sg/personal-trainer-cost-singapore#article",
-        "headline": "Personal Trainer Cost in Singapore 2026",
+        "headline": "Personal Trainer Cost in Singapore",
         "description": "Understand personal training rates, trial session fees and package options with PersonalTrainer.sg, Trusted in Singapore Since 2002.",
         "url": "https://www.personaltrainer.sg/personal-trainer-cost-singapore",
         "image": "https://www.personaltrainer.sg/personal-trainer-cost-singapore-2026.avif",
@@ -98,7 +98,7 @@ export default function PersonalTrainerCostSingaporePage() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "How much does a personal trainer cost in Singapore in 2026?",
+            "name": "How much does a personal trainer cost in Singapore?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "In Singapore, personal training rates generally range from $80 to $200+ per hour depending on coach experience, qualification, package volume, and location. At PersonalTrainer.sg, single rates range from $80 per session (Student promotional rate) to $136 per session (Foundation 12-session tier), while 60-session Signature packages average $96 per session."
@@ -134,7 +134,7 @@ export default function PersonalTrainerCostSingaporePage() {
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Personal Trainer Cost Singapore 2026",
+            "name": "Personal Trainer Cost Singapore",
             "item": "https://www.personaltrainer.sg/personal-trainer-cost-singapore"
           }
         ]
@@ -161,7 +161,7 @@ export default function PersonalTrainerCostSingaporePage() {
           <span className="text-gray-600">/</span>
           <Link href="/rates" className="hover:text-[#C5A059] transition-colors">Rates</Link>
           <span className="text-gray-600">/</span>
-          <span className="text-[#C5A059]">Cost Singapore 2026</span>
+          <span className="text-[#C5A059]">Cost Singapore</span>
         </nav>
 
         {/* ── HERO BANNER IMAGE ── */}
@@ -170,19 +170,19 @@ export default function PersonalTrainerCostSingaporePage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#161616] border border-[#C5A059]/40 shadow-lg">
               <Sparkles size={14} className="text-[#C5A059]" />
               <span className="text-[11px] sm:text-xs font-oswald uppercase tracking-widest text-[#C5A059] font-bold">
-                Singapore Fitness Pricing Guide 2026
+                Singapore Fitness Pricing Guide
               </span>
             </div>
           </div>
 
-          <h1 className="sr-only">Personal Trainer Cost in Singapore 2026 by PersonalTrainer.sg</h1>
+          <h1 className="sr-only">Personal Trainer Cost in Singapore by PersonalTrainer.sg</h1>
 
           {/* Top Hero Banner Graphic */}
           <div className="relative w-full rounded-2xl overflow-hidden border border-[#C5A059]/40 shadow-2xl bg-[#0a0a0a] group">
             <a href="#rates" title="View Personal Training Rates" className="block cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#C5A059]">
               <img
                 src="/personal-trainer-cost-singapore-2026.avif"
-                alt="Personal Trainer Cost in Singapore 2026 by PersonalTrainer.sg"
+                alt="Personal Trainer Cost in Singapore by PersonalTrainer.sg"
                 width={1672}
                 height={941}
                 loading="eager"
@@ -244,7 +244,7 @@ export default function PersonalTrainerCostSingaporePage() {
 
           <div className="space-y-4 text-gray-200 text-sm sm:text-base leading-relaxed font-sans">
             <p>
-              If you are researching the cost of engaging a personal fitness coach in Singapore in 2026, rates typically fluctuate widely between <strong>$80 and $250+ per hour</strong>. This price disparity is influenced by several critical variables: trainer credentials, location accessibility, whether you train solo or as a pair, session frequency, and overall package size.
+              If you are researching the cost of engaging a personal fitness coach in Singapore, rates typically fluctuate widely between <strong>$80 and $250+ per hour</strong>. This price disparity is influenced by several critical variables: trainer credentials, location accessibility, whether you train solo or as a pair, session frequency, and overall package size.
             </p>
             <p>
               Many commercial gym chains promote seemingly low introductory session rates, only to require costly monthly gym membership contracts, recurring admin fees, or inexperienced junior staff assigned to rotate through your workouts.

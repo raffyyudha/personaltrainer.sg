@@ -76,3 +76,23 @@ References:
 - https://developers.cloudflare.com/pages/platform/limits/
 - https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/
 - https://nextjs.org/docs/app/guides/static-exports
+
+## SEO release checks
+
+The site uses [Cloudflare Pages path redirects](https://developers.cloudflare.com/pages/configuration/redirects/) in public/_redirects. A domain redirect needs a separate [Cloudflare Single Redirect](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-api/). The rule object in [cloudflare-www-rule.json](cloudflare-www-rule.json) matches the bare hostname or HTTP on www, preserves path and query, and sends a permanent redirect to HTTPS www. Review the zone’s existing rules first. Add the rule to the existing dynamic redirect phase without replacing unrelated rules. No DNS change is included.
+
+Run these checks from the project root. Replace out with the location of the release being checked.
+
+~~~sh
+node --import tsx scripts/check-local-links.ts
+node scripts/audit-indexability.mjs out
+node --import tsx scripts/check-seo-release.ts out
+~~~
+
+With a local Cloudflare Pages emulator listening on port 8797, run the following test. Omit the base URL to check the public site after publication, including the host redirect.
+
+~~~sh
+node scripts/verify-seo-http.mjs http://127.0.0.1:8797
+~~~
+
+Check the five affected pages again in Search Console after Google crawls them. Compare Google’s selected canonical with the declared URL. Google previously chose /singapore/weight-loss-liv-at-mb-singapore for all five. Confirm the new WhatsApp event in GA4 DebugView without sending a message. The event records click placement and service where available. Use actual WhatsApp enquiries and paid bookings for business results.

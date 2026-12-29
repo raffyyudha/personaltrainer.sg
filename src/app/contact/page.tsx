@@ -1,5 +1,6 @@
 "use client";
 
+import { trackWhatsApp } from "@/components/whatsapp-analytics";
 import React, { useState, useEffect, useRef } from "react";
 import Link from "@/components/SiteLink";
 import Navbar from "@/components/Navbar";
@@ -198,7 +199,8 @@ export default function ContactPage() {
 
     const whatsappUrl = `https://wa.me/6591081781?text=${encodeURIComponent(messageLines)}`;
 
-    window.open(whatsappUrl, "_blank");
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+    trackWhatsApp("contact_form");
 
     setFormStatus("success");
     setTimeout(() => {

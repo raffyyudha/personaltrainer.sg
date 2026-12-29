@@ -971,7 +971,7 @@ export default function StrengthTrainingMedicalWeightLossPage() {
               href="/personal-trainer-cost-singapore"
               className="p-3 bg-[#0a0a0a] border border-white/10 rounded-lg text-gray-300 hover:text-[#C5A059] hover:border-[#C5A059]/40 transition-colors flex items-center justify-between"
             >
-              <span>Personal Trainer Cost 2026</span>
+              <span>Personal Trainer Cost</span>
               <ArrowRight size={14} className="text-[#C5A059]" />
             </Link>
 

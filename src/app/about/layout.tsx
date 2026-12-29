@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Md Salaudin Adam (DONN) | Personal Trainer Singapore | PersonalTrainer.sg",
-  description: "Learn more about Md Salaudin Adam (DONN), Founder and Fitness Director of PersonalTrainer.sg. Trusted in Singapore Since 2002 with 24 Years of Coaching Experience in Personal Training, Weight Loss, Strength Training, Senior Fitness, Couple Training, Kickboxing Fitness and Body Transformation.",
+  title: "Meet DONN | Personal Trainer in Singapore Since 2002",
+  description: "Meet Md Salaudin Adam (DONN), founder of PersonalTrainer.sg. Learn how he plans personal training sessions around your goals, schedule and location.",
   alternates: {
     canonical: "https://www.personaltrainer.sg/about"
   }

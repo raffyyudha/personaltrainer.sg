@@ -51,10 +51,10 @@ export default function RatesPage() {
             >
               <div>
                 <span className="text-[11px] font-oswald uppercase text-[#C5A059] tracking-widest font-bold block mb-1">
-                  Complete 2026 Price Breakdown
+                  Complete Price Breakdown
                 </span>
                 <h3 className="font-oswald text-base sm:text-lg font-bold uppercase text-white group-hover:text-[#C5A059] transition-colors">
-                  Personal Trainer Cost Singapore 2026 Guide
+                  Personal Trainer Cost Singapore Guide
                 </h3>
                 <p className="text-xs text-gray-400 font-sans mt-1">
                   Explore 90-minute trial breakdowns, student concessions, factor analyses, and single vs couple rates.

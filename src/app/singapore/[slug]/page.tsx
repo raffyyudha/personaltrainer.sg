@@ -1,3 +1,4 @@
+import { localLinks } from "@/data/pseo/local-links";
 import React from "react";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -437,6 +438,16 @@ export default async function PseoSlugPage({ params }: PageProps) {
       </section>
 
       {/* FOOTER */}
+      <nav aria-label="Local training options" className="max-w-6xl mx-auto px-6 py-10 border-t border-white/10">
+        <h2 className="text-xl font-bold text-white mb-4">Training options near {pageData.locationName}</h2>
+        <ul className="flex flex-wrap gap-x-5 gap-y-3 text-sm text-[#D4AF37]">
+          {localLinks(pageData).map(link => (
+            <li key={link.href}><Link className="hover:underline" href={link.href}>{link.label}</Link></li>
+          ))}
+          <li><Link href="/personal-trainer-cost-singapore">Compare training costs</Link></li>
+          <li><Link href="/results#transformations">See client results</Link></li>
+        </ul>
+      </nav>
       <Footer />
     </div>
   );

@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.personaltrainer.sg"),
-  title: "Personal Trainer Singapore | PersonalTrainer.sg | Md Salaudin Adam (DONN)",
-  description: "PersonalTrainer.sg provides premium Personal Training in Singapore for Weight Loss, Strength Training, Senior Fitness, Couple Training, Kickboxing Fitness and Lifestyle Transformation. Led by Md Salaudin Adam (DONN), Founder and Fitness Director, Trusted in Singapore Since 2002 with 24 Years of Coaching Experience.",
+  title: "Personal Trainer Singapore | Home & Condo Gym Training",
+  description: "Train at home or in an approved condo gym in Singapore. Compare personal training rates, see client results and ask DONN about a trial on WhatsApp.",
   alternates: {
     canonical: "https://www.personaltrainer.sg/"
   },

@@ -1,5 +1,6 @@
 "use client";
 
+import { trackWhatsAppLink } from "@/components/whatsapp-analytics";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Lenis from "lenis";
@@ -25,6 +26,7 @@ function WhatsAppButton() {
   return (
     <a
       href={WA_LINK}
+      data-wa-placement="floating"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with PersonalTrainer.sg on WhatsApp"
@@ -131,6 +133,11 @@ export default function ClientBody({
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
+
+  useEffect(() => {
+    document.addEventListener("click", trackWhatsAppLink, true);
+    return () => document.removeEventListener("click", trackWhatsAppLink, true);
+  }, []);
 
   useEffect(() => {
     // ── Register GSAP plugins ──────────────────────────────────────────────

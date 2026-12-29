@@ -22,7 +22,6 @@ console.log("Generating PSEO Matrix URLs...");
 const pseoPages = generatePseoMatrix();
 console.log(`Found ${pseoPages.length} PSEO pages.`);
 
-const dateStr = new Date().toISOString().split("T")[0];
 
 let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
 xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
@@ -30,7 +29,6 @@ xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 for (const page of mainPages) {
   xml += `  <url>\n`;
   xml += `    <loc>${page.url}</loc>\n`;
-  xml += `    <lastmod>${dateStr}</lastmod>\n`;
   xml += `    <changefreq>${page.changefreq}</changefreq>\n`;
   xml += `    <priority>${page.priority}</priority>\n`;
   xml += `  </url>\n`;
@@ -39,7 +37,6 @@ for (const page of mainPages) {
 for (const page of pseoPages) {
   xml += `  <url>\n`;
   xml += `    <loc>${baseUrl}/singapore/${page.slug}</loc>\n`;
-  xml += `    <lastmod>${dateStr}</lastmod>\n`;
   xml += `    <changefreq>weekly</changefreq>\n`;
   xml += `    <priority>0.8</priority>\n`;
   xml += `  </url>\n`;

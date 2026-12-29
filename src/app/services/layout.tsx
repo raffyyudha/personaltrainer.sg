@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Personal Training Services Singapore | Weight Loss Training, Strength Training, Senior Fitness | PersonalTrainer.sg",
-  description: "PersonalTrainer.sg provides professional Personal Training services in Singapore, including Weight Loss Training, Strength Training, Senior Fitness Training, Couple Training, Kickboxing Fitness, Corporate Wellness and Online Coaching. Led by Md Salaudin Adam (DONN), Founder and Fitness Director, Trusted in Singapore Since 2002 with 24 Years of Coaching Experience.",
+  title: "Personal Training Singapore | Weight Loss, Strength & Seniors",
+  description: "Choose a weight loss personal trainer, strength training or senior fitness in Singapore. Explore home and condo gym sessions, rates and trial availability.",
   alternates: {
     canonical: "https://www.personaltrainer.sg/services"
   }

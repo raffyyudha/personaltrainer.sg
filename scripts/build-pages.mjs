@@ -1,7 +1,7 @@
 import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { rm, rename } from "node:fs/promises";
+import { rm, rename, mkdir, writeFile } from "node:fs/promises";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 process.chdir(root);
@@ -11,6 +11,10 @@ if (path.dirname(uploadDirectory) !== path.resolve(root) || path.basename(upload
   throw new Error("Refusing to clean a directory outside the generated out folder.");
 }
 await rm(uploadDirectory, { recursive: true, force: true });
+await mkdir(path.join(root, ".next", "server"), { recursive: true });
+try {
+  await writeFile(path.join(root, ".next", "server", "pages-manifest.json"), "{}");
+} catch {}
 
 for (const args of [
   ["--import", "tsx", "scripts/generate-sitemap.ts"],

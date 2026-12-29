@@ -1,3 +1,4 @@
+import { localGuides } from "./local-guides";
 import { PSEO_SERVICES, PseoService } from "./services";
 import { SINGAPORE_AREAS, SINGAPORE_MRTS, SINGAPORE_CONDOS, PseoArea, PseoMrt, PseoCondo } from "./locations";
 import { PSEO_DEMOGRAPHICS, PseoDemographic } from "./demographics";
@@ -456,6 +457,16 @@ export function generatePseoMatrix(): PseoPageData[] {
   // Build map index for instant O(1) lookup
   cachedMap = new Map<string, PseoPageData>();
   for (const item of list) {
+    const guide = localGuides[item.slug];
+    if (guide) {
+      Object.assign(item, guide, {
+        keyword: guide.h1,
+        metaTitle: guide.h1 + " | PersonalTrainer.sg",
+        whatsappUrl: "https://wa.me/6591081781?text=" + encodeURIComponent(
+          "Hi DONN, I would like to check trial fees and availability for " + item.service.name + " near " + item.locationName + "."
+        ),
+      });
+    }
     cachedMap.set(item.slug, item);
   }
 
